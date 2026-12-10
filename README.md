@@ -32,7 +32,7 @@
 ## 🚀 What I'm Working On
 
 ```diff
-+ 🧪 Exploring AI + backend systems
++ 🧪 Building a Chess Engine in C#
 ```
 
 ---
