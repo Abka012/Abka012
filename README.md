@@ -43,7 +43,7 @@
 <p align="center">
 
 💻 **Languages**
-C • C++ • Python • JavaScript • TypeScript
+Python • TypeScript • C# • Rust
 
 🌐 **Development**
 React • Node.js • HTML • CSS • Tailwind
