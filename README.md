@@ -33,6 +33,7 @@
 
 ```diff
 + 🧪 Building a Chess Engine in C#
++ 🧪 Building a Chess Opening Trainer in Blazor 
 ```
 
 ---
